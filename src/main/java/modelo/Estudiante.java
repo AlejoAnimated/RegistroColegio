@@ -19,6 +19,7 @@ public class Estudiante extends Persona {
 
     @Override
     public String reporte() {
+        
         return "- " + super.reporte() + " | Grado: " + grado;
     }
 }
