@@ -23,6 +23,7 @@ public class Persona {
     }
 
     public String reporte() {
+        
         return "Nombre: " + nombre + " | Dirección: " + direccion + " | Teléfono: " + telefono+ " | Fecha Nacimiento: " + fechaNacimiento;
     }
 }
