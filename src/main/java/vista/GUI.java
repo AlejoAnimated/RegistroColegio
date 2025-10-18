@@ -59,7 +59,6 @@ public class GUI {
         String telefono = JOptionPane.showInputDialog("Teléfono:");
         String fecha = JOptionPane.showInputDialog("Fecha de nacimiento (DD/MM/AAAA):");
         String grado = JOptionPane.showInputDialog("Grado:");
-
         estudiantes.add(new Estudiante(nombre, direccion, telefono, fecha, grado));
         JOptionPane.showMessageDialog(null, "Estudiante registrado correctamente.");
     }
