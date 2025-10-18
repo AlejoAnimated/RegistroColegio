@@ -92,7 +92,6 @@ public class GUI {
             JOptionPane.showMessageDialog(null, "No hay estudiantes registrados.");
             return;
         }
-
         String texto = "LISTA DE ESTUDIANTES \n\n";
         for (Estudiante estudiantes : estudiantes) {
             texto += estudiantes.reporte() + "\n";
