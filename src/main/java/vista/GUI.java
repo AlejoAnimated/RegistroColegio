@@ -20,7 +20,6 @@ public class GUI {
 
     public void menu() {
         int opcion;
-
         do {
             opcion = Integer.parseInt(JOptionPane.showInputDialog(
                     "REGISTRO COLEGIO: \n\n"
