@@ -104,7 +104,6 @@ public class GUI {
             JOptionPane.showMessageDialog(null, "No hay profesores registrados.");
             return;
         }
-
         for (int i = 0; i < profesores.size() - 1; i++) {
             for (int j = 0; j < profesores.size() - i - 1; j++) {
                 if (profesores.get(j).getPagoMensual() > profesores.get(j + 1).getPagoMensual()) {
