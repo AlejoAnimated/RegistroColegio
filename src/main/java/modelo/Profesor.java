@@ -43,7 +43,6 @@ public class Profesor extends Persona {
         this.pagoMensual = pago;
         this.prestaciones = pago * 0.17;
         return pago;
-        
     }
 
     public double getPagoMensual() {
