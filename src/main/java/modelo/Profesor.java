@@ -18,8 +18,7 @@ public class Profesor extends Persona {
     private double pagoMensual; // almacena el pago final
     private double prestaciones;
 
-    public Profesor(String nombre, String direccion, String telefono, String fechaNacimiento,
-            String cedula, String area, double salarioHora, int horasDictadas) {
+    public Profesor(String nombre, String direccion, String telefono, String fechaNacimiento, String cedula, String area, double salarioHora, int horasDictadas) {
         super(nombre, direccion, telefono, fechaNacimiento);
         this.cedula = cedula;
         this.area = area;
