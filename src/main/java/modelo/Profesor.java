@@ -55,6 +55,7 @@ public class Profesor extends Persona {
 
     @Override
     public String reporte() {
+        
         return "- " + super.reporte()+ " | Cédula: " + cedula + " | Área: " + area + " | Pago Mensual: $" + pagoMensual + " | Prestaciones: $" + prestaciones;
     }
 }
