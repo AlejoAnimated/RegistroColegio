@@ -11,7 +11,7 @@ package modelo;
 public class Profesor extends Persona {
 
     
-    String cedula;
+    private String cedula;
     private String area;
     private double salarioHora;
     private int horasDictadas;
