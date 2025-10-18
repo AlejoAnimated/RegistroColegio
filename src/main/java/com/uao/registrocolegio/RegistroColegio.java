@@ -12,7 +12,9 @@ import vista.GUI;
 public class RegistroColegio {
 
     public static void main(String[] args) {
+        
         GUI gui = new GUI();
         gui.menu();
+        
     }
 }
