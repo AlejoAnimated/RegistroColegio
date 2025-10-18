@@ -74,7 +74,6 @@ public class GUI {
         int horasDictadas = Integer.parseInt(JOptionPane.showInputDialog("Horas dictadas este mes:"));
 
         Profesor profesor = new Profesor(nombre, direccion, telefono, fecha, cedula, area, salarioHora, horasDictadas);
-
         int opcion = Integer.parseInt(JOptionPane.showInputDialog("¿El profesor tiene horas extra?\n1. Sí\n2. No"));
 
         if (opcion == 1) {
